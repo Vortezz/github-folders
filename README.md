@@ -10,7 +10,7 @@ NOTE : Everything is processed locally, none of your data is sent to a remote se
 
 ## Installation
 
-The extension is available for [Firefox](https://addons.mozilla.org/en-US/firefox/addon/github-folders/) and [Google Chrome]() (Approval pending).
+The extension is available for [Firefox](https://addons.mozilla.org/en-US/firefox/addon/github-folders/) and [Google Chrome](https://chromewebstore.google.com/detail/cgnemoekmdinggnkmdfihekdkofedgpo/)).
 
 ## Contributing
 
